@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "eros fiuza",
+    "telefone": "21971732973",
+    "bairro": "meier",
+    "cpf": "19769030767",
+    "fonte": "sistema",
+    "aceita_promocoes": true,
+    "cadastrado_em": "11/11/2026 20:44:10"
+  },
+  {
+    "nome": "marcos paulo",
+    "telefone": "21995209557",
+    "bairro": "olaria",
+    "cpf": "19769038741",
+    "fonte": "sistema",
+    "aceita_promocoes": true,
+    "cadastrado_em": "11/11/2026 20:44:35"
+  }
+]
